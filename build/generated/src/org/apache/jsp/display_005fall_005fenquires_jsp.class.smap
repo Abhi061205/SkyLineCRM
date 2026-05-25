@@ -1,0 +1,16 @@
+SMAP
+display_005fall_005fenquires_jsp.java
+JSP
+*S JSP
+*F
++ 0 display_all_enquires.jsp
+display_all_enquires.jsp
+*L
+1,50:45
+51,11:96
+61,3:107
+64,11:110,3
+75,4:143
+80,8:149
+87,9:157
+*E

@@ -1,0 +1,36 @@
+ul{
+          list-style-type: none;
+          background:linear-gradient(to right,deeppink,orange);
+          overflow: hidden;
+          margin: 0px;
+          padding: 0px;
+      }
+      li a{
+          color: white;
+          font-size: 22px;
+          padding: 5px 10px;
+          float: left;
+      }
+      .datashift{
+          float: right;
+      }
+      a{
+          color: white;
+      }
+      a:hover{
+          color: white;
+          text-decoration: none;
+      }
+      .cardbox{
+          background:deeppink;
+          color: white;
+          font-size: 20px;
+          font-weight: bold;
+          padding: 30px;
+
+      }
+      .brandname{
+          font-size: 30px;
+          font-weight: bold;
+          font-family: Arial;
+      }
